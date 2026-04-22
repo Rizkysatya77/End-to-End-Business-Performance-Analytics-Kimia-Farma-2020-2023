@@ -85,7 +85,7 @@ The dashboard includes:
 	- Province
 	- City
 
-# Key Insights (Example)
+# Key Insights
 Revenue peaked in 2022, followed by a decline in 2023
 - Java Barat dominates both transaction volume and nett sales
 - Several provinces show high branch ratings but low transaction ratings, indicating possible service inconsistency
